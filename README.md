@@ -8,6 +8,7 @@ The study area for this project is the volcanic region of Marie Byrd Land (MBL) 
 <p align="center">
 <img width="478" height="396" alt="Study Area" align="center" src="https://github.com/user-attachments/assets/8ae4200b-c6ae-47fd-acfc-e7c6d13d94f0" />
 </p>
+
 ## Methods
 We use both Co-Simulation and SGS to create realizations of our study area. This mixed approach allows us to use Co-Simulation, which requires a linear correlation between parameters to function. This means for this project that Co-Simulation can only be used when there is a linear correlation between ice surface elevation and bed elevation. In this case correlation only occurs at higher elevations where the ice is generally thinner.
 - Import and set data boundary from Bed Machine
@@ -28,7 +29,6 @@ The results from this project are 100 realizations of the study are in MBL, whic
 <p align="center">
 <img width="503" height="500" alt="MBL with caption" src="https://github.com/user-attachments/assets/863d7613-123d-4a77-9ee2-2a614785bf77" />
 </p>
-
 
 ## How to Use
 ### Environment/Dependancies  
