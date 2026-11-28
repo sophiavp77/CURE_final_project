@@ -23,8 +23,8 @@ We use both Co-Simulation and SGS to create realizations of our study area. This
 ## Results
 The results from this project are 100 realizations of the study are in MBL, which can be used to update DEMOGORGN. The final realizations show both the realistic topography from the geostatistical methods, as well as clear peaks of the higher elevation volcanoes from the Co-Simulation methods. While this approach can not be applied everywhere, it will give our simulations more realistic topography with a better representation of the many rigid volcanic peaks in MBL.
 <img width="2096" height="732" alt="Comparison" src="https://github.com/user-attachments/assets/85071fdb-382e-45e4-b40f-ac7c97541c3c" />
+<img width="1077" height="1000" alt="MBL with caption" src="https://github.com/user-attachments/assets/863d7613-123d-4a77-9ee2-2a614785bf77" />
 
-**Placeholder: Picture of example MBL final visual**
 ## How to Use
 ### Environment/Dependancies  
 We recommend creating a conda environment using the geostats2026.yml file. 
@@ -70,7 +70,8 @@ For downloading and visualizing data from DEMOGORGN this project follows steps f
 <img width="150" height="150" alt="30" src="https://github.com/user-attachments/assets/da8793cc-b0ba-4d63-972e-d41e3e6f8e5a" />
 
 ## Poster
-**Placeholder: Picture of poster**
+<img width="2500" height="1875" alt="MBL Cure Poster" src="https://github.com/user-attachments/assets/47d3fa25-15f6-4245-a108-65c2f48037e4" />
+
 ## References
 - Behrendt, J. C. (1999). Crustal and lithospheric structure of the west Antarctic rift system from geophysical investigations - a review. Global and Planetary Change, 23(1–4), 25–44. https://doi.org/10.1016/s0921-8181(99)00049-1
 - Lucas, E. M., Nyblade, A. A., Wiens, D. A., Aster, R. C., & Wilson, T. J. (2025). Seismic evidence for widespread active magmatism in eastern marie byrd land, Antarctica. Geophysical Research Letters, 52(19). https://doi.org/10.1029/2025gl116647
