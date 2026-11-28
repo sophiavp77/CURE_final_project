@@ -5,7 +5,9 @@ This repository contains the implementation of Sequential Gaussian Simulation (S
 Previously the bed topography of MBL has been mapped by Bedmap, BedMachine, and DEMOGORGAN. Bedmap and BedMachine rely mainly on kriging, while DEMOGORGAN uses SGS. Kriging will often make a smoothed surface with irregularities, which might cause issues when visualizing volcanoes. DEMOGORGAN uses SGS to simulate the bed topography, but it does not represent the volcanism in MBL well. The method used in this project is both Sequential Gaussian Simulation (SGS) and Co-Simulation. Co-Simulation is used at higher elevations where there is linear correlation between ice surface elevation and bed elevation, and SGS is used everywhere else. 
 ### Study Area
 The study area for this project is the volcanic region of Marie Byrd Land (MBL) in West Antarctica. In this region there are many subglacial volcanoes which makes for many peaks and varied topography. 
+<p align="center">
 <img width="478" height="396" alt="Study Area" align="center" src="https://github.com/user-attachments/assets/8ae4200b-c6ae-47fd-acfc-e7c6d13d94f0" />
+</p>
 ## Methods
 We use both Co-Simulation and SGS to create realizations of our study area. This mixed approach allows us to use Co-Simulation, which requires a linear correlation between parameters to function. This means for this project that Co-Simulation can only be used when there is a linear correlation between ice surface elevation and bed elevation. In this case correlation only occurs at higher elevations where the ice is generally thinner.
 - Import and set data boundary from Bed Machine
@@ -23,7 +25,9 @@ We use both Co-Simulation and SGS to create realizations of our study area. This
 ## Results
 The results from this project are 100 realizations of the study are in MBL, which can be used to update DEMOGORGN. The final realizations show both the realistic topography from the geostatistical methods, as well as clear peaks of the higher elevation volcanoes from the Co-Simulation methods. While this approach can not be applied everywhere, it will give our simulations more realistic topography with a better representation of the many rigid volcanic peaks in MBL.
 <img width="2096" height="732" alt="Comparison" src="https://github.com/user-attachments/assets/85071fdb-382e-45e4-b40f-ac7c97541c3c" />
-<img width="1077" height="1000" alt="MBL with caption" src="https://github.com/user-attachments/assets/863d7613-123d-4a77-9ee2-2a614785bf77" />
+<p align="center">
+<img width="808" height="750" alt="MBL with caption" src="https://github.com/user-attachments/assets/863d7613-123d-4a77-9ee2-2a614785bf77" />
+</p>
 
 ## How to Use
 ### Environment/Dependancies  
