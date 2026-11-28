@@ -46,13 +46,18 @@ conda activate geostats2026
 - import gstatsim as gs
 - import random
 ### Data:
-We use data from Bed Machine v3 (placeholder data access). Download this data. The file path will need to be adjusted to where you have saved the data.
+We use data from Bed Machine v3 (located in Data folder). Download this data. The file path will need to be adjusted to where you have saved the data.
 ### Files:
-- **DEMOGORGN_MBL_Visual.ipynb** : downloading and visualizing DEMOGORGAN’s bed elevation for the MBL study area
-- **DEMOGORGN_Test_Visual.ipynb** : downloading and visualizing DEMOGORGAN’s bed elevation for the test area
-- **Simulation_MBL** : running all 100 simulations of whole MBL area on HiPerGator
-- **Simulation_Test.ipynb** : Running 1 combined SGS and Co-Simulation simulation on test area
-- **geostats2026.yml** : the enviroment we used, described above
+- **DEMOGORGN_MBL_Visual.ipynb** : downloading and visualizing DEMOGORGAN’s bed elevation for the MBL study area.
+- **DEMOGORGN_Test_Visual.ipynb** : downloading and visualizing DEMOGORGAN’s bed elevation for the test area.
+- **MBL_Hipergator_sims** : file to run and save all 100 realizations of MBL. This is run on hipergator and saves each realization as a NetCDF for DEMOGORGN.
+- **Simulation_MBL** : Running 1 combined SGS and Co-Simulation simulation on MBL with visuals and plots, but it has to be run on HiperGator.
+- **Simulation_Test.ipynb** : Running 1 combined SGS and Co-Simulation simulation on test area with visuals and plots.
+- **geostats2026.yml** : the enviroment we used, described above.
+- **Data file** :
+-   **mbl_data.nc** : data used for MBL simulations Originally from Bed Machine v3.
+-   **Test_data.nc** : data used for the test area simulations. Originally from Bed Machine v3.
+
 
 In order to reproduce the results we created, the files should be run as is. If you would like to look at a different smaller test area of MBL you can adjust the initial coordinates in Simulation_Test.ipynb
 ## Acknowledgements & Data Sources
