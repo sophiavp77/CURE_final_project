@@ -26,8 +26,9 @@ We use both Co-Simulation and SGS to create realizations of our study area. This
 The results from this project are 100 realizations of the study are in MBL, which can be used to update DEMOGORGN. The final realizations show both the realistic topography from the geostatistical methods, as well as clear peaks of the higher elevation volcanoes from the Co-Simulation methods. While this approach can not be applied everywhere, it will give our simulations more realistic topography with a better representation of the many rigid volcanic peaks in MBL.
 <img width="2096" height="732" alt="Comparison" src="https://github.com/user-attachments/assets/85071fdb-382e-45e4-b40f-ac7c97541c3c" />
 <p align="center">
-<img width="808" height="750" alt="MBL with caption" src="https://github.com/user-attachments/assets/863d7613-123d-4a77-9ee2-2a614785bf77" />
+<img width="503" height="500" alt="MBL with caption" src="https://github.com/user-attachments/assets/863d7613-123d-4a77-9ee2-2a614785bf77" />
 </p>
+
 
 ## How to Use
 ### Environment/Dependancies  
