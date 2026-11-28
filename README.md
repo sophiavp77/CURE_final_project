@@ -54,9 +54,9 @@ We use data from Bed Machine v3 (located in Data folder). Download this data. Th
 - **Simulation_MBL** : Running 1 combined SGS and Co-Simulation simulation on MBL with visuals and plots, but it has to be run on HiperGator.
 - **Simulation_Test.ipynb** : Running 1 combined SGS and Co-Simulation simulation on test area with visuals and plots.
 - **geostats2026.yml** : the enviroment we used, described above.
-- **Data file** :
--   **mbl_data.nc** : data used for MBL simulations Originally from Bed Machine v3.
--   **Test_data.nc** : data used for the test area simulations. Originally from Bed Machine v3.
+- Data file :
+  - **mbl_data.nc** : data used for MBL simulations Originally from Bed Machine v3.
+  - **Test_data.nc** : data used for the test area simulations. Originally from Bed Machine v3.
 
 
 In order to reproduce the results we created, the files should be run as is. If you would like to look at a different smaller test area of MBL you can adjust the initial coordinates in Simulation_Test.ipynb
