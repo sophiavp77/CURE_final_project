@@ -62,6 +62,7 @@ We use data from Bed Machine v3 (located in Data folder). Download this data. Th
 In order to reproduce the results we created, the files should be run as is. If you would like to look at a different smaller test area of MBL you can adjust the initial coordinates in Simulation_Test.ipynb
 ## Acknowledgements & Data Sources
 Initial data is from Bed Machine v3
+
 Geostatistical methods (SGS and Co-Simulation) methods are from Emma Mackie’s GStatSim: https://github.com/GatorGlaciology/GStatSim/tree/main   
 For downloading and visualizing data from DEMOGORGN this project follows steps from: https://developmentseed.org/astera-demogorgn/ 
 
